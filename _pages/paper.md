@@ -6,7 +6,7 @@ nav: true
 nav_order: 5
 ---
 
-{% include figure.liquid path="assets/img/paper/paper-main.jpg" title="Paper" class="img-fluid rounded z-depth-1 mx-auto d-block" width="420" %}
+<!-- Profile photo (assets/img/paper/paper-main.jpg) to be added once the image is uploaded. -->
 
 # Paper
 
