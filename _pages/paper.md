@@ -12,7 +12,7 @@ nav_order: 5
 
 **Paper** is a Shiba Inu residing in Tokyo, where he serves as Chief Morale Officer and Head of Perimeter Security. He was born in July 2021 in Hokkaido and relocated to Tokyo as a puppy.
 
-His research focuses on street-level urban sensing: he collects high-resolution olfactory data on the streets of Tokyo twice daily, in all weather conditions. He is a frequent collaborator of the [Sekimoto–Nakai Lab](https://sekilab.csis.u-tokyo.ac.jp/) (unofficial), where his duties include morale, security, and reminding everyone that it is time to go outside.
+His research focuses on street-level urban sensing: he collects high-resolution olfactory data on the streets of Tokyo twice daily, in all weather conditions.
 
 ## At a Glance
 
@@ -20,7 +20,7 @@ His research focuses on street-level urban sensing: he collects high-resolution 
 - **Born:** July 2021, Hokkaido, Japan
 - **Gender:** Male
 - **Based in:** Tokyo, Japan
-- **Affiliation:** Ma Household; Sekimoto–Nakai Lab (unofficial)
+- **Affiliation:** Ma Household
 - **Advisor:** Jue Ma
 - **Fieldwork:** Twice daily
 - **Instagram:** [@paper0705](https://www.instagram.com/paper0705)
