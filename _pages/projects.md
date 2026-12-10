@@ -27,7 +27,7 @@ We work at four levels. First, we **understand** the structure of shrinkage: our
 - Xu, X., **Ma, J.**, Sho, K., & Seta, F. (2024). [Are East Asian "shrinking cities" falling into a loop? Insights from the interplay between population decline and metropolitan concentration in Japan](https://doi.org/10.1016/j.cities.2024.105445). *Cities*, 155, 105445.
 - Kajiwara, K., **Ma, J.**, Seto, T., Sekimoto, Y., Ogawa, Y., & Omata, H. (2022). [Development of current estimated household data and agent-based simulation of the future population distribution of households in Japan](https://doi.org/10.1016/j.compenvurbsys.2022.101873). *Computers, Environment and Urban Systems*, 98, 101873.
 
-<p style="color: var(--global-theme-color);"><em>We welcome research assistants interested in this topic — please feel free to <a href="mailto:majue@csis.u-tokyo.ac.jp" style="color: inherit; text-decoration: underline;">contact me</a>.</em></p>
+<p style="color: #B509AC !important; font-weight: bold;"><em>* We welcome research assistants interested in this topic — please feel free to <a href="mailto:majue@csis.u-tokyo.ac.jp" style="color: #B509AC !important; text-decoration: underline;">contact me</a>.</em></p>
 
 </div>
 </div>
@@ -50,6 +50,26 @@ First, we **sense** how people move: mining GPS and mobility survey data to clas
 - **Ma, J.**, Pang, Y., Omata, H., & Sekimoto, Y. (2026). MyCityMobility: A Scenario-Based Public Transport Evaluation Platform with GTFS and Synthetic People Flow. *ACM SIGSPATIAL*.
 - Fu, J., Zhong, Z., Wang, X., **Ma, J.**, & Sekimoto, Y. (2025). [Linking Urban Morphology and Human Activity Patterns: An Empirical Study Based on Mobility Survey Data from the Paris Region](https://doi.org/10.1109/BigData66926.2025.11402166). *IEEE International Conference on Big Data (BigData)*.
 - Chen, K., **Ma, J.**, Zhao, C., & Sekimoto, Y. (2025). Temporal Convolutional Network Forecasting of Tourism Demand Indicators Based on GPS Data: A Case Study in Japan. *NetMob*.
+
+</div>
+</div>
+
+<div class="card mt-4">
+<div class="card-body" markdown="1">
+
+## Generative AI and Digital Twins for Urban Planning
+
+{% include figure.html path="assets/img/projects/genai-framework.svg" title="Project framework" class="img-fluid rounded z-depth-1 mx-auto d-block" %}
+
+Urban planning decisions depend on data that are scattered across news archives, planning documents, and incompatible databases, and on models that non-expert stakeholders cannot easily inspect. This project uses generative AI and digital-twin methods to close both gaps.
+
+First, we **structure** unstructured urban data: large language models turn raw news archives into precise regional event data that can be linked to places and time. Second, we **build** the physical layer of the digital twin: predicting building height from footprints and urban planning information supplies the three-dimensional city model that simulation requires. Third, we support **decisions**: cost-and-effect simulation models and citizen-oriented planning tools let stakeholders compare compact-city and regional planning scenarios — population, administrative cost, visitors, and traffic — before implementation, making the planning process more transparent and participatory.
+
+**Selected publications**
+
+- Hovhannisyan, A., **Ma, J.**, & Sekimoto, Y. (2026). From Chaos to Structure: Building Precise Regional Event Data from Raw News Archives with Large Language Models. *IEEE International Conference on Big Data (BigData)*.
+- **Ma, J.**, Zhao, C., Ogawa, Y., & Sekimoto, Y. (2025). [Predicting Building Height from Footprint and Urban Planning Information for Digital Twin Generation](https://doi.org/10.5194/isprs-archives-XLVIII-4-W15-2025-107-2025). *ISPRS Archives*, XLVIII-4/W15-2025, 107–112.
+- **Ma, J.**, Shibuya, Y., Pang, Y., Omata, H., & Sekimoto, Y. (2024). [A cost-and-effect simulation model for compact city approaches: A case study in Japan](https://doi.org/10.1016/j.cities.2024.105212). *Cities*, 152, 105212.
 
 </div>
 </div>
