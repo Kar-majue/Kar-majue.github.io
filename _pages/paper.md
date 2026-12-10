@@ -6,11 +6,13 @@ nav: true
 nav_order: 5
 ---
 
+<style>.post-header { display: none; }</style>
+
 <div class="profile float-right" style="width: 30%; margin-left: 1.5rem; margin-bottom: 1rem;">
 {% include figure.html path="assets/img/paper/paper-main.jpg" title="Paper" class="img-fluid rounded z-depth-1" %}
 </div>
 
-# Paper
+<h1 class="post-title"><span class="font-weight-bold">Paper</span> Ma</h1>
 
 **Chief Morale Officer & Head of Perimeter Security @Ma Household, Tokyo.**
 
