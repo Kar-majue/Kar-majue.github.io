@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888"/>
+    </marker>
+  </defs>
+  <g text-anchor="middle">
+    <rect x="5" y="55" width="172" height="130" rx="10" fill="none" stroke="#b509ac" stroke-width="1.5"/>
+    <text x="91" y="90" font-size="15" font-weight="bold" fill="#b509ac">1 · Understand</text>
+    <text x="91" y="118" font-size="12" fill="#555">Why cities shrink</text>
+    <text x="91" y="138" font-size="12" fill="#555">Urban growth divides &amp;</text>
+    <text x="91" y="156" font-size="12" fill="#555">metropolitan concentration</text>
+
+    <rect x="197" y="55" width="172" height="130" rx="10" fill="none" stroke="#b509ac" stroke-width="1.5"/>
+    <text x="283" y="90" font-size="15" font-weight="bold" fill="#b509ac">2 · Estimate</text>
+    <text x="283" y="118" font-size="12" fill="#555">Who lives where</text>
+    <text x="283" y="138" font-size="12" fill="#555">Dwelling-level synthetic</text>
+    <text x="283" y="156" font-size="12" fill="#555">households from urban data</text>
+
+    <rect x="389" y="55" width="172" height="130" rx="10" fill="none" stroke="#b509ac" stroke-width="1.5"/>
+    <text x="475" y="90" font-size="15" font-weight="bold" fill="#b509ac">3 · Simulate</text>
+    <text x="475" y="118" font-size="12" fill="#555">What comes next</text>
+    <text x="475" y="138" font-size="12" fill="#555">Household microsimulation</text>
+    <text x="475" y="156" font-size="12" fill="#555">for compact-city policy</text>
+
+    <rect x="581" y="55" width="172" height="130" rx="10" fill="none" stroke="#b509ac" stroke-width="1.5"/>
+    <text x="667" y="90" font-size="15" font-weight="bold" fill="#b509ac">4 · Apply</text>
+    <text x="667" y="118" font-size="12" fill="#555">Where it matters</text>
+    <text x="667" y="138" font-size="12" fill="#555">Mobility, planning &amp;</text>
+    <text x="667" y="156" font-size="12" fill="#555">cross-domain research</text>
+
+    <line x1="180" y1="120" x2="193" y2="120" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+    <line x1="372" y1="120" x2="385" y2="120" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+    <line x1="564" y1="120" x2="577" y2="120" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+    <text x="380" y="222" font-size="13" font-style="italic" fill="#777">Disaggregated population estimation and forecasting for policy evaluation under population decline and aging</text>
+  </g>
+</svg>

@@ -6,13 +6,19 @@ nav: true
 nav_order: 5
 ---
 
-{% include figure.html path="assets/img/paper/paper-main.jpg" title="Paper" class="img-fluid rounded z-depth-1 mx-auto d-block" width="420" %}
+<div class="profile float-right" style="width: 30%; margin-left: 1.5rem; margin-bottom: 1rem;">
+{% include figure.html path="assets/img/paper/paper-main.jpg" title="Paper" class="img-fluid rounded z-depth-1" %}
+</div>
 
 # Paper
+
+**Chief Morale Officer & Head of Perimeter Security @Ma Household, Tokyo.**
 
 **Paper** is a Shiba Inu residing in Tokyo, where he serves as Chief Morale Officer and Head of Perimeter Security. He was born in July 2021 in Hokkaido and relocated to Tokyo as a puppy.
 
 His research focuses on street-level urban sensing: he collects high-resolution olfactory data on the streets of Tokyo twice daily, in all weather conditions.
+
+<div class="clearfix"></div>
 
 ## At a Glance
 
