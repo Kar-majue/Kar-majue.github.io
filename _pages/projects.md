@@ -35,7 +35,7 @@ We work at four levels. First, we **understand** the structure of shrinkage: our
 <div class="card mt-4">
 <div class="card-body" markdown="1">
 
-## Smart Mobility Analytics and Digital Twins with People-Flow Data
+## Mobility Analytics and Digital Twins with People-Flow Data
 
 {% include figure.html path="assets/img/projects/mobility-framework.svg" title="Project framework" class="img-fluid rounded z-depth-1 mx-auto d-block" %}
 
