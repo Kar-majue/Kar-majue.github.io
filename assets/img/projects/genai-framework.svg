@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888"/>
+    </marker>
+  </defs>
+  <g text-anchor="middle">
+    <rect x="20" y="55" width="220" height="130" rx="10" fill="none" stroke="#b509ac" stroke-width="1.5"/>
+    <text x="130" y="90" font-size="16" font-weight="bold" fill="#b509ac">1 · Structure</text>
+    <text x="130" y="118" font-size="13" fill="#555">Unstructured urban data</text>
+    <text x="130" y="138" font-size="13" fill="#555">LLMs turn news archives</text>
+    <text x="130" y="156" font-size="13" fill="#555">into regional event data</text>
+
+    <rect x="270" y="55" width="220" height="130" rx="10" fill="none" stroke="#b509ac" stroke-width="1.5"/>
+    <text x="380" y="90" font-size="16" font-weight="bold" fill="#b509ac">2 · Build</text>
+    <text x="380" y="118" font-size="13" fill="#555">The digital twin</text>
+    <text x="380" y="138" font-size="13" fill="#555">Building height prediction</text>
+    <text x="380" y="156" font-size="13" fill="#555">for 3D city models</text>
+
+    <rect x="520" y="55" width="220" height="130" rx="10" fill="none" stroke="#b509ac" stroke-width="1.5"/>
+    <text x="630" y="90" font-size="16" font-weight="bold" fill="#b509ac">3 · Decide</text>
+    <text x="630" y="118" font-size="13" fill="#555">With scenarios</text>
+    <text x="630" y="138" font-size="13" fill="#555">Cost-and-effect simulation</text>
+    <text x="630" y="156" font-size="13" fill="#555">for planning evaluation</text>
+
+    <line x1="244" y1="120" x2="264" y2="120" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+    <line x1="494" y1="120" x2="514" y2="120" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+    <text x="380" y="222" font-size="13" font-style="italic" fill="#777">Generative AI and digital twins for transparent, participatory urban planning</text>
+  </g>
+</svg>
